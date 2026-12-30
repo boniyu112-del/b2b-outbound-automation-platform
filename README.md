@@ -99,3 +99,7 @@ Core backend APIs, lead scoring, company research and email generation have been
 Boni
 
 AI Application Engineering | Python | AI Integration | Backend Automation
+
+## System Architecture
+
+See [System Architecture](docs/ARCHITECTURE.md) for the system design, core components and processing flow.
