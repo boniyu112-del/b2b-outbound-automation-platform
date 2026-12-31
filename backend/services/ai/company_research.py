@@ -63,6 +63,7 @@ Return:
             {"role": "user", "content": prompt},
         ],
         response_format={"type": "json_object"},
+        max_completion_tokens=800,
         temperature=0.2,
     )
 

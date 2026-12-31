@@ -103,3 +103,7 @@ AI Application Engineering | Python | AI Integration | Backend Automation
 ## System Architecture
 
 See [System Architecture](docs/ARCHITECTURE.md) for the system design, core components and processing flow.
+
+## Offline Test Report
+
+See [Offline AI Testing Report](docs/TEST_REPORT.md) for the 25-test validation results, mocked AI scenarios, and limitations.

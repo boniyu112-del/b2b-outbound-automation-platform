@@ -14,7 +14,7 @@ def create_openai_client() -> OpenAI:
             "OPENAI_API_KEY is not configured."
         )
 
-    return OpenAI(api_key=api_key)
+    return OpenAI(api_key=api_key, timeout=30.0, max_retries=0)
 
 
 def get_openai_model() -> str:
