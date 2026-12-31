@@ -1,0 +1,8 @@
+{
+  "mode": "offline_mock",
+  "result": {
+    "subject": "Improving Your Sales Workflow",
+    "email_body": "Hello Alex,\n\nI wanted to introduce an AI sales automation platform that may help streamline lead qualification and research.\n\nWould you be open to a short demonstration?",
+    "call_to_action": "Schedule a product demonstration"
+  }
+}

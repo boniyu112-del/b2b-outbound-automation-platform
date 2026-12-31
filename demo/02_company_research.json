@@ -1,0 +1,17 @@
+{
+  "mode": "offline_mock",
+  "input_company": "Northstar AI",
+  "result": {
+    "company_summary": "Synthetic SaaS company focused on business operations.",
+    "potential_needs": [
+      "Sales automation",
+      "Lead qualification"
+    ],
+    "potential_pain_points": [
+      "Manual prospect research"
+    ],
+    "product_fit": "Potential fit for an AI sales automation platform.",
+    "recommended_approach": "Offer a product demonstration.",
+    "confidence": 0.85
+  }
+}

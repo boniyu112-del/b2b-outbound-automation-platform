@@ -1,0 +1,33 @@
+{
+  "mode": "deterministic_local",
+  "input": {
+    "company_name": "Northstar AI",
+    "contact_name": "Alex Morgan",
+    "email": "alex.morgan@example.com",
+    "website": "https://northstar.example.com",
+    "industry": "SaaS",
+    "company_size": "51-200",
+    "source": "website"
+  },
+  "result": {
+    "score": 100,
+    "category": "high",
+    "score_breakdown": {
+      "industry_fit": 30,
+      "company_size_fit": 25,
+      "website_presence": 15,
+      "contactability": 15,
+      "profile_completeness": 10,
+      "source_information": 5
+    },
+    "reasons": [
+      "Industry matches the demo target industries.",
+      "Company size matches the preferred target range.",
+      "Company website information is available.",
+      "Contact email is available.",
+      "Company and contact names are available.",
+      "Lead acquisition source is recorded."
+    ],
+    "recommended_action": "Prioritize for human review and personalized outreach."
+  }
+}
