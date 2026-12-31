@@ -107,3 +107,7 @@ See [System Architecture](docs/ARCHITECTURE.md) for the system design, core comp
 ## Offline Test Report
 
 See [Offline AI Testing Report](docs/TEST_REPORT.md) for the 25-test validation results, mocked AI scenarios, and limitations.
+
+## Engineering Case Study
+
+Read the [Engineering Case Study](docs/PROJECT_CASE_STUDY.md) for the business problem, architecture, implementation, validation, and engineering challenges.
